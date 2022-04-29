@@ -14,3 +14,7 @@ The built files are added to the `/build` directory. Specifically, after buildin
 - `/build/index.js`
 
 If these files do not appear in your plugin, it will not work.
+
+## Development Mode
+
+During development it can be maddening to run `npm run build` every time you make a change. Running `npm run dev` instead will allow the process to keep running and listen for changes. Every time your JavaScript changes, the built files will automatically be updated (note: you still need to refresh the browser page for these changes to take effect).
